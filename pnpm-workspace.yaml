@@ -1,0 +1,8 @@
+# Remove when web-ext's Cheerio dependency uses patched versions.
+overrides:
+    domutils: 4.1.2
+    css-what: ^8.1.0
+    parse5@<8.1.1: ^8.1.1
+    multimatch>minimatch: ^11.0.8
+patchedDependencies:
+    domutils@4.1.2: patches/domutils@4.1.2.patch
